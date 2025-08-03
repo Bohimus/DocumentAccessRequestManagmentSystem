@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36327.8 d17.14
+VisualStudioVersion = 17.14.36327.8
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.API", "DocumentAccessRequestManagmentSystem.API\DocumentAccessRequestManagmentSystem.API.csproj", "{D266ACFF-4A5B-4B2F-AE59-B4821777F5ED}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.Domain", "DocumentAccessRequestManagmentSystem.Domain\DocumentAccessRequestManagmentSystem.Domain.csproj", "{876A87FA-5426-494A-93B3-C763036607B3}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.Application", "DocumentAccessRequestManagmentSystem.Application\DocumentAccessRequestManagmentSystem.Application.csproj", "{3168C178-2A04-4C15-BB41-DA069CDFB32E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.UnitTests", "DocumentAccessRequestManagmentSystem.UnitTests\DocumentAccessRequestManagmentSystem.UnitTests.csproj", "{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{3168C178-2A04-4C15-BB41-DA069CDFB32E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3168C178-2A04-4C15-BB41-DA069CDFB32E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3168C178-2A04-4C15-BB41-DA069CDFB32E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
