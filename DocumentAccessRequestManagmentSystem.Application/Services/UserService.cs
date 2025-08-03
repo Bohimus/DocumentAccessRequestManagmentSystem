@@ -1,6 +1,5 @@
-﻿using DocumentAccessRequestManagmentSystem.Application.Common.DTOs.Users;
+﻿using DocumentAccessRequestManagmentSystem.Application.Common.DTOs.User;
 using DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.User;
-using DocumentAccessRequestManagmentSystem.Infrastructure.Data.Repositories;
 
 namespace DocumentAccessRequestManagmentSystem.Application.Services;
 
@@ -13,9 +12,9 @@ internal class UserService : IUserService
         _userRepository = userRepository;
     }
 
-    public async Task<IEnumerable<UserDTO>> GetUsers()
+    public async Task<IEnumerable<ReadUserDTO>> GetUsers()
     {
         var users = await _userRepository.GetUsers();
-        return users.Select(u => new UserDTO(Username: u.Username));
+        return users.Select(u => new ReadUserDTO(u.Id, u.Username));
     }
 }

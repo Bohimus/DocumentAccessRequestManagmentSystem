@@ -1,8 +1,8 @@
 ﻿using DocumentAccessRequestManagmentSystem.Domain.Models;
 
-namespace DocumentAccessRequestManagmentSystem.Infrastructure.Data.Repositories;
+namespace DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.User;
 
 public interface IUserRepository
 {
-    Task<IEnumerable<User>> GetUsers();
+    Task<IEnumerable<UserEntity>> GetUsers();
 }

@@ -1,8 +1,8 @@
-﻿using DocumentAccessRequestManagmentSystem.Application.Common.DTOs.Users;
+﻿using DocumentAccessRequestManagmentSystem.Application.Common.DTOs.User;
 
 namespace DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.User;
 
 public interface IUserService
 {
-    Task<IEnumerable<UserDTO>> GetUsers();
+    Task<IEnumerable<ReadUserDTO>> GetUsers();
 }
