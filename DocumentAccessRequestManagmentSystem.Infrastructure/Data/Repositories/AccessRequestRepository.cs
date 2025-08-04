@@ -21,8 +21,7 @@ internal class AccessRequestRepository : IAccessRequestRepository
 
     public async Task<AccessRequestEntity?> GetAccessRequest(Guid userId, Guid documentId)
     {
-        var accessRequest = await _appDbContext.AccessRequests.FindAsync(userId, documentId);
-        return accessRequest;
+        return await _appDbContext.AccessRequests.FindAsync(userId, documentId);
     }
 
     public async Task<AccessRequestEntity?> CreateAccessRequest(Guid userId, Guid documentId, string? reason)
@@ -37,6 +36,11 @@ internal class AccessRequestRepository : IAccessRequestRepository
         var document = await _appDbContext.Documents.FindAsync(documentId);
 
         if (document is null)
+        {
+            return null;
+        }
+
+        if (document.AccessibleUsers.Any(au => au.Id == userId))
         {
             return null;
         }

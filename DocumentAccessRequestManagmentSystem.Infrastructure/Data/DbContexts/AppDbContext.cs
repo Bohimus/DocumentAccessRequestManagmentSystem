@@ -35,19 +35,19 @@ internal class AppDbContext : DbContext
     private void SeedData()
     {
         Users.RemoveRange(Users);
-        var userId = new Guid("11111111-1111-1111-1111-111111111111");
-        var user = new UserEntity { Id = userId, Username = "User" };
-        Users.Add(user);
+        var userId1 = new Guid("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1");
+        var user1 = new UserEntity { Id = userId1, Username = "User1" };
+        Users.Add(user1);
+
+        var userId2 = new Guid("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2");
+        var user2 = new UserEntity { Id = userId2, Username = "User2" };
+        Users.Add(user2);
 
         Documents.RemoveRange(Documents);
-        var documentId = new Guid("22222222-2222-2222-2222-222222222222");
+        var documentId = new Guid("dddddddd-dddd-dddd-dddd-dddddddddddd");
         var document = new DocumentEntity { Id = documentId, Title = "Document" };
-        document.AccessibleUsers.Add(user);
+        document.AccessibleUsers.Add(user1);
         Documents.Add(document);
-
-        //AccessRequests.RemoveRange(AccessRequests);
-        //var accessRequest = new AccessRequestEntity { UserId = userId, DocumentId = documentId, Reason = "Reason" };
-        //AccessRequests.Add(accessRequest);
 
         SaveChanges();
     }

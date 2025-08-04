@@ -21,7 +21,7 @@ GET {{host}}/accessRequests
 Accept: application/json
 
 ###
-GET {{host}}/accessRequests/11111111-1111-1111-1111-111111111111/22222222-2222-2222-2222-222222222222
+GET {{host}}/accessRequests/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2/dddddddd-dddd-dddd-dddd-dddddddddddd
 Accept: application/json
 
 ###
@@ -30,8 +30,8 @@ Content-Type: application/json
 Accept: application/json
 
 {
-  "userId": "11111111-1111-1111-1111-111111111111",
-  "documentId": "22222222-2222-2222-2222-222222222222",
+  "userId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2",
+  "documentId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
   "reason": "Reason"
 }
 
@@ -42,3 +42,20 @@ Accept: application/json
 ###
 GET {{host}}/requestDecisions
 Accept: application/json
+
+###
+GET {{host}}/requestDecisions/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2/dddddddd-dddd-dddd-dddd-dddddddddddd
+Accept: application/json
+
+###
+POST {{host}}/requestDecisions
+Content-Type: application/json
+Accept: application/json
+
+{
+  "userId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2",
+  "documentId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+  "reviewerUserId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1",
+  "isPositive": true,
+  "comment": "Comment"
+}

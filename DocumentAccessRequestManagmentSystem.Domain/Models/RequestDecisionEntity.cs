@@ -10,5 +10,5 @@ public record RequestDecisionEntity
     public Guid ReviewerUserId { get; set; }
     public UserEntity ReviewerUser { get; set; } = default!;
     public bool IsPositive { get; set; }
-    public string Comment { get; set; } = default!;
+    public string? Comment { get; set; }
 }

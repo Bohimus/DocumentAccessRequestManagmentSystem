@@ -5,4 +5,6 @@ namespace DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.Req
 public interface IRequestDecisionRepository
 {
     Task<IEnumerable<RequestDecisionEntity>> GetRequestDecisions();
+    Task<RequestDecisionEntity?> GetRequestDecision(Guid userId, Guid documentId);
+    Task<RequestDecisionEntity?> CreateRequestDecision(Guid userId, Guid documentId, Guid reviewerUserId, bool isPositive, string? comment);
 }
