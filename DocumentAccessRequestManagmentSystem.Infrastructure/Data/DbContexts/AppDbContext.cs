@@ -36,16 +36,16 @@ internal class AppDbContext : DbContext
     {
         Users.RemoveRange(Users);
         var userId1 = new Guid("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1");
-        var user1 = new UserEntity { Id = userId1, Username = "User1" };
+        var user1 = new UserEntity { Id = userId1, Username = "John" };
         Users.Add(user1);
 
         var userId2 = new Guid("aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2");
-        var user2 = new UserEntity { Id = userId2, Username = "User2" };
+        var user2 = new UserEntity { Id = userId2, Username = "Sarah" };
         Users.Add(user2);
 
         Documents.RemoveRange(Documents);
         var documentId = new Guid("dddddddd-dddd-dddd-dddd-dddddddddddd");
-        var document = new DocumentEntity { Id = documentId, Title = "Document" };
+        var document = new DocumentEntity { Id = documentId, Title = "Constitution" };
         document.AccessibleUsers.Add(user1);
         Documents.Add(document);
 

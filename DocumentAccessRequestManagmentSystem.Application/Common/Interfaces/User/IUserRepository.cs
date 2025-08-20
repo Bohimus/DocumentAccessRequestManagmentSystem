@@ -5,4 +5,6 @@ namespace DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.Use
 public interface IUserRepository
 {
     Task<IEnumerable<UserEntity>> GetUsers();
+    Task<UserEntity?> GetUser(Guid id);
+    Task<UserEntity?> CreateUser(string username);
 }

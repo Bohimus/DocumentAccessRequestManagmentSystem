@@ -5,4 +5,6 @@ namespace DocumentAccessRequestManagmentSystem.Application.Common.Interfaces.Use
 public interface IUserService
 {
     Task<IEnumerable<ReadUserDTO>> GetUsers();
+    Task<ReadUserDTO?> GetUser(GetUserDTO item);
+    Task<ReadUserDTO?> CreateUser(CreateUserDTO item);
 }

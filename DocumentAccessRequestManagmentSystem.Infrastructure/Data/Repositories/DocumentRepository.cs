@@ -18,4 +18,12 @@ internal class DocumentRepository : IDocumentRepository
     {
         return await _appDbContext.Documents.ToListAsync();
     }
+
+    public async Task<DocumentEntity> CreateDocument(string title)
+    {
+        var document = new DocumentEntity { Title = title };
+        _appDbContext.Documents.Add(document);
+        await _appDbContext.SaveChangesAsync();
+        return document;
+    }
 }

@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagm
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.UnitTests", "DocumentAccessRequestManagmentSystem.UnitTests\DocumentAccessRequestManagmentSystem.UnitTests.csproj", "{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DocumentAccessRequestManagmentSystem.Desktop", "DocumentAccessRequestManagmentSystem.Desktop\DocumentAccessRequestManagmentSystem.Desktop.csproj", "{806E2B91-1BDD-4867-8E06-8795109CADAB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E268DF28-AC0A-4CDB-96F9-33ACA06EC9CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{806E2B91-1BDD-4867-8E06-8795109CADAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{806E2B91-1BDD-4867-8E06-8795109CADAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{806E2B91-1BDD-4867-8E06-8795109CADAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{806E2B91-1BDD-4867-8E06-8795109CADAB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

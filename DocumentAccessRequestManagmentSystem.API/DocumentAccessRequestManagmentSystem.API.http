@@ -4,6 +4,18 @@
 GET {{host}}/users
 Accept: application/json
 
+###
+GET {{host}}/users/aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1
+Accept: application/json
+
+###
+POST {{host}}/users
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username": "Steve"
+}
 
 
 

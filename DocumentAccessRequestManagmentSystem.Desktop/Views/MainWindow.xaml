@@ -1,0 +1,29 @@
+﻿<Window x:Class="DocumentAccessRequestManagmentSystem.Desktop.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:viewModels="clr-namespace:DocumentAccessRequestManagmentSystem.Desktop.ViewModels"
+        xmlns:views="clr-namespace:DocumentAccessRequestManagmentSystem.Desktop.Views"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance Type=viewModels:MainViewModel, IsDesignTimeCreatable=False}"
+        Title="Document Access Request Managment System" Height="350" Width="525">
+
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type viewModels:MenuViewModel}">
+            <views:MenuView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:UsersViewModel}">
+            <views:UsersView/>
+        </DataTemplate>
+    </Window.Resources>
+
+    <DockPanel>
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Background="LightGray">
+            <Button Content="Menu" Command="{Binding NavigateMenuCommand}" Margin="5"/>
+            <Button Content="Users" Command="{Binding NavigateUsersCommand}" Margin="5"/>
+        </StackPanel>
+
+        <ContentControl Content="{Binding NavigationService.CurrentViewModel}"/>
+    </DockPanel>
+</Window>

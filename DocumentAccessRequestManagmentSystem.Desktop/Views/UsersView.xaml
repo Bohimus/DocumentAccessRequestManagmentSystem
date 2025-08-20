@@ -1,0 +1,40 @@
+﻿<UserControl x:Class="DocumentAccessRequestManagmentSystem.Desktop.Views.UsersView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:viewModels="clr-namespace:DocumentAccessRequestManagmentSystem.Desktop.ViewModels"
+             xmlns:helpers="clr-namespace:DocumentAccessRequestManagmentSystem.Desktop.Helpers"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DataContext="{d:DesignInstance Type=viewModels:UsersViewModel, IsDesignTimeCreatable=False}">
+
+    <UserControl.Resources>
+        <helpers:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+    </UserControl.Resources>
+
+    <Grid Background="CornflowerBlue">
+        <StackPanel>
+            <TextBlock Text="Users" FontWeight="Bold" FontSize="20" HorizontalAlignment="Center" />
+
+            <Button HorizontalAlignment="Stretch" Margin="5" Command="{Binding AddNewUserCommand}">+</Button>
+            
+            <ListBox ItemsSource="{Binding Users}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Margin="5">
+                            <TextBlock Text="{Binding Username}" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <TextBlock
+                Text="Loading..." 
+                Visibility="{Binding IsLoading, Converter={StaticResource BoolToVisibilityConverter}}"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Foreground="Gray"/>
+
+        </StackPanel>
+    </Grid>
+</UserControl>
